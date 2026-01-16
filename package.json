@@ -1,0 +1,14 @@
+{
+  "name": "monorepo-todo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "web": "pnpm --filter web dev",
+    "mobile": "pnpm --filter mobile start",
+    "core:build": "pnpm --filter core build"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "pnpm": "^8.0.0"
+  }
+}
