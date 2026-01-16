@@ -1,0 +1,7 @@
+# Ignorar node_modules em todos os diretórios
+node_modules/
+
+# Ignorar node_modules específicos
+/apps/mobile/node_modules/
+/apps/web/node_modules/
+/packages/core/node_modules/

@@ -16,7 +16,6 @@ Este é um projeto monorepo que contém uma aplicação web e uma aplicação mo
 
 - [tasks.md](tasks.md): Lista de tarefas e estrutura do projeto.
 - [tutorial.md](tutorial.md): Guia de configuração e uso do projeto.
-- [chat.md](chat.md): Informações relacionadas ao suporte e comunicação do projeto.
 
 ## Como rodar o projeto
 
